@@ -1,46 +1,46 @@
 # Between 🌌
 
-> *"Ela nunca imaginou que encontraria a magia no quintal de casa."*
+> *"She never imagined she would find magic in her own backyard."*
 
-**Between** é um jogo estilo boss rush 2D desenvolvido em Lua para o console de fantasia TIC-80. O jogo combate frenético e mecânicas de voo (jetpack) em uma jornada interdimensional.
+**Between** is a 2D boss rush game developed in Lua for the TIC-80 fantasy console. Fast-paced combat and jetpack flight mechanics drive an interdimensional journey.
 
-## 📖 Sinopse
+## 📖 Synopsis
 
-Uma jovem garota sempre foi uma devoradora de histórias de fantasia. Seus cabelos azuis e mente inquieta sempre buscaram por magia, mas ela nunca imaginou que a encontraria no quintal de casa.
+A young girl has always been a devourer of fantasy stories. With blue hair and a restless mind, she constantly sought magic — but she never imagined she would find it in her own backyard.
 
-Tudo muda em uma tarde tranquila, quando seu inseparável cachorrinho persegue algo para dentro de uma fenda misteriosa na terra. Ao tentar salvá-lo, ela é puxada por uma força e para em um santuário entre dimensões.
+Everything changes on a quiet afternoon when her loyal little dog chases something into a mysterious crack in the ground. While trying to save him, she is pulled by a strange force and ends up in a sanctuary between dimensions.
 
-Ela acorda longe de casa, sem seu cachorro, mas com um Cajado pulsando em suas mãos. Diante dela, quatro portais os aguardam. Para voltar para casa, ela terá que viver a aventura que sempre leu nos livros.
+She wakes up far from home, without her dog, but now holding a Staff pulsating with power. Before her, four portals await. To return home, she must live the adventure she had only ever read about.
 
-## 🎮 Funcionalidades
+## 🎮 Features
 
-* **BOSS RUSH** Navegue por diferentes mapas e dimensões interconectadas e enfrente inimigos.
-* **Combate Dinâmico:** Utilize um cajado mágico com 5 tipos de tiros desbloqueáveis (Peashooter, Spread, Chaser, Lobber, Charge).
-* **Movimentação Fluida:** Domine o uso do **Jetpack** e do **Dash** para desviar de inimigos e superar obstáculos.
-* **Chefes Desafiadores:** Enfrente 4 chefes únicos e um desafio final para salvar seu amigo.
+* **BOSS RUSH:** Navigate through interconnected dimensions and take on enemy encounters.
+* **Dynamic Combat:** Wield a magical staff with 5 unlockable shot types (Peashooter, Spread, Chaser, Lobber, Charge).
+* **Fluid Movement:** Master the **Jetpack** and **Dash** to dodge enemies and overcome obstacles.
+* **Challenging Bosses:** Face 4 unique bosses and a final challenge to save your friend.
 
-## 🕹️ Controles
+## 🕹️ Controls
 
-| Ação | Teclado | Gamepad |
-| :--- | :--- | :--- |
-| **Mover** | `A` / `D` ou Setas | D-Pad / Analógico |
-| **Pular / Voar** | `W` ou Seta Cima | Botão A |
-| **Dash** | `Espaço` | Botão B |
-| **Atirar** | `K` ou `Z` | Botão X |
-| **Especial** | `L` ou `X` | D-Pad Baixo |
-| **Trocar Arma** | `Q` / `E` | Botões de Ombro (L/R) |
+| Action            | Keyboard                | Gamepad                |
+| :---------------- | :---------------------- | :--------------------- |
+| **Move**          | `A` / `D` or Arrow Keys | D-Pad / Analog Stick   |
+| **Jump / Fly**    | `W` or Up Arrow         | A Button               |
+| **Dash**          | `Space`                 | B Button               |
+| **Shoot**         | `K` or `Z`              | X Button               |
+| **Special**       | `L` or `X`              | D-Pad Down             |
+| **Switch Weapon** | `Q` / `E`               | Shoulder Buttons (L/R) |
 
-## 🛠️ Como Jogar
+## 🛠️ How to Play
 
-Este jogo foi desenvolvido para o **TIC-80 Fantasy Console**.
+This game was developed for the **TIC-80 Fantasy Console**.
 
-1. Baixe o [TIC-80](https://tic80.com/) (versão gratuita ou Pro).
-2. Abra o arquivo `.tic` do jogo
-3. Pressione `ESC` para abrir o editor e `CTRL+R` para rodar o jogo.
+1. Download [TIC-80](https://tic80.com/) (free or Pro version).
+2. Open the game’s `.tic` file.
+3. Press `ESC` to open the editor and `CTRL+R` to run the game.
 
-## 👥 Créditos
+## 👥 Credits
 
-Este jogo foi desenvolvido por:
+This game was developed by:
 
 * **Danniel Holanda**
 * **Igor Moreira**
@@ -50,6 +50,8 @@ Este jogo foi desenvolvido por:
 
 ---
 
-### 🎓 Institucional
+### 🎓 Institutional
 
-Este projeto foi desenvolvido como um trabalho da disciplina de **Linguagens de Programação**, lecionada pelo **Professor Diego Ascânio** no **CEFET-MG Campus V**.
+This project was developed as part of the **Programming Languages** course, taught by **Professor Diego Ascânio** at **CEFET-MG Campus V**.
+
+---
